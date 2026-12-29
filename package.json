@@ -1,0 +1,20 @@
+{
+  "name": "better-auth-api",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "migrate": "npx auth@latest migrate --config src/infrastructure/auth.js"
+  },
+  "dependencies": {
+    "better-auth": "^1.7.32",
+    "next": "^16.5.3",
+    "next-swagger-doc": "^0.5.0",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "swagger-ui-react": "^5.36.0",
+    "zod": "^4.6.7"
+  }
+}
