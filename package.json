@@ -2,7 +2,7 @@
   "name": "better-auth-api",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "node scripts/dev.js",
     "build": "next build",
     "start": "next start",
     "migrate": "npx auth@latest migrate --config src/infrastructure/auth.js"
@@ -16,5 +16,8 @@
     "react-dom": "^19.3.1",
     "swagger-ui-react": "^5.36.0",
     "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "open-cli": "^9.0.0"
   }
 }
